@@ -62,6 +62,7 @@ import { soulSpec } from "./soul-spec";
 import { hubspotServer } from "./hubspot";
 import { clickhouseServer } from "./clickhouse";
 import { salesforceServer } from "./salesforce";
+import { revenueScoutServer } from "./revenue-scout";
 import { twilioServer } from "./twilio";
 import { pineconeServer } from "./pinecone";
 import { prismaServer } from "./prisma";
@@ -172,6 +173,7 @@ const curatedMcpServers: MCPServer[] = [
   // CRM & Business
   hubspotServer,
   salesforceServer,
+  revenueScoutServer,
   // Analytics
   clickhouseServer,
   // AI Persona Management
