@@ -2,6 +2,7 @@ import { MCPServer } from "@/lib/types";
 import { productosMcp } from "./productos-mcp";
 import { airtableServer } from "./airtable";
 import { churnsolutionServer } from "./churnsolution";
+import { leadScorerServer } from "./lead-scorer";
 import { apidogServer } from "./apidog";
 import { atlassianServer } from "./atlassian";
 import { awsServer } from "./aws";
@@ -158,6 +159,7 @@ const curatedMcpServers: MCPServer[] = [
   atlassianServer,
   airtableServer,
   churnsolutionServer,
+  leadScorerServer,
   shopifyServer,
   raygunServer,
   // Database & Infrastructure
