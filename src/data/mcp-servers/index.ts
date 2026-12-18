@@ -27,6 +27,7 @@ import { githubServer } from "./github";
 import { googleDriveServer } from "./google-drive";
 import { googleMapsServer } from "./google-maps";
 import { grafanaServer } from "./grafana";
+import { healthvietnamServer } from "./healthvietnam";
 import { jiraServer } from "./jira";
 import { kubernetesServer } from "./kubernetes";
 import { linearServer } from "./linear";
@@ -219,6 +220,8 @@ const curatedMcpServers: MCPServer[] = [
   trackmysharesServer,
   // MCP Discovery
   findMcpServer,
+  // Health & Clinical Reference
+  healthvietnamServer,
   // eSignature
   dottedsignServer,
   safeinstallServer,
