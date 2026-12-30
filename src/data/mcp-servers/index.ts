@@ -1,5 +1,6 @@
 import { MCPServer } from "@/lib/types";
 import { productosMcp } from "./productos-mcp";
+import { altworthyServer } from "./altworthy";
 import { airtableServer } from "./airtable";
 import { churnsolutionServer } from "./churnsolution";
 import { apidogServer } from "./apidog";
@@ -157,6 +158,7 @@ const curatedMcpServers: MCPServer[] = [
   // Business Tools
   atlassianServer,
   airtableServer,
+  altworthyServer,
   churnsolutionServer,
   shopifyServer,
   raygunServer,
