@@ -87,6 +87,7 @@ import { amplitudeServer } from "./amplitude";
 import { mysqlServer } from "./mysql";
 import { gitlabServer } from "./gitlab";
 import { circleciServer } from "./circleci";
+import { ziplineServer } from "./zipline";
 import { qdrantServer } from "./qdrant";
 import { semgrepServer } from "./semgrep";
 import { tinybirdServer } from "./tinybird";
@@ -205,6 +206,7 @@ const curatedMcpServers: MCPServer[] = [
   mysqlServer,
   gitlabServer,
   circleciServer,
+  ziplineServer,
   qdrantServer,
   semgrepServer,
   tinybirdServer,
